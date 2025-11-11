@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <h2>Acme Admin</h2>
+      <ul class="nav-list">
+        <li><a href="#" class="active">Overview</a></li>
+        <li><a href="#">Reports</a></li>
+        <li><a href="#">Team</a></li>
+        <li><a href="#">Settings</a></li>
+      </ul>
+      <button id="logout-button" type="button">Log out</button>
+    </aside>
+    <main class="main-content">
+      <header>
+        <h1>Hello, <span data-user-email>Guest</span>!</h1>
+        <p>Here is a quick snapshot of your team's performance.</p>
+      </header>
+      <section class="card-grid">
+        <article class="stat-card">
+          <h3>Active Projects</h3>
+          <strong>8</strong>
+          <p>Two new projects kicked off this week.</p>
+        </article>
+        <article class="stat-card">
+          <h3>Team Members</h3>
+          <strong>24</strong>
+          <p>Three pending action items for onboarding.</p>
+        </article>
+        <article class="stat-card">
+          <h3>Support Tickets</h3>
+          <strong>12</strong>
+          <p>Five tickets need follow-up responses.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+</html>
